@@ -1,0 +1,27 @@
+/* Home page enhancements */
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.18) 0%, transparent 60%);
+  filter: blur(40px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.trending {
+  position: relative;
+}
+
+.trending h2 {
+  font-size: 1.7rem;
+}
+
+/* Stagger cards */
+.movie-grid .movie-card {
+  animation-delay: calc(0.05s * var(--i, 0));
+}
